@@ -1,0 +1,14 @@
+C:\Users\oliwk\Desktop\RPGInheritance\bin\Debug\net8.0\RPGInheritance.exe
+C:\Users\oliwk\Desktop\RPGInheritance\bin\Debug\net8.0\RPGInheritance.deps.json
+C:\Users\oliwk\Desktop\RPGInheritance\bin\Debug\net8.0\RPGInheritance.runtimeconfig.json
+C:\Users\oliwk\Desktop\RPGInheritance\bin\Debug\net8.0\RPGInheritance.dll
+C:\Users\oliwk\Desktop\RPGInheritance\bin\Debug\net8.0\RPGInheritance.pdb
+C:\Users\oliwk\Desktop\RPGInheritance\obj\Debug\net8.0\RPGInheritance.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\oliwk\Desktop\RPGInheritance\obj\Debug\net8.0\RPGInheritance.AssemblyInfoInputs.cache
+C:\Users\oliwk\Desktop\RPGInheritance\obj\Debug\net8.0\RPGInheritance.AssemblyInfo.cs
+C:\Users\oliwk\Desktop\RPGInheritance\obj\Debug\net8.0\RPGInheritance.csproj.CoreCompileInputs.cache
+C:\Users\oliwk\Desktop\RPGInheritance\obj\Debug\net8.0\RPGInheritance.dll
+C:\Users\oliwk\Desktop\RPGInheritance\obj\Debug\net8.0\refint\RPGInheritance.dll
+C:\Users\oliwk\Desktop\RPGInheritance\obj\Debug\net8.0\RPGInheritance.pdb
+C:\Users\oliwk\Desktop\RPGInheritance\obj\Debug\net8.0\RPGInheritance.genruntimeconfig.cache
+C:\Users\oliwk\Desktop\RPGInheritance\obj\Debug\net8.0\ref\RPGInheritance.dll
